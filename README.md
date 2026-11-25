@@ -1,0 +1,1 @@
+# SIC26-Analisis-del-impacto-del-rebranding-en-la-visibilidad-y-preferencia-de-compra-de-productos
