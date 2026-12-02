@@ -1,5 +1,5 @@
-# Análisis del impacto del rebranding en la visibilidad y preferencia de compra de productos  
-**El caso de Dunkin' Donuts → Dunkin' y su efecto en la acción DNKN**
+# Análisis del comportamiento bursátil tras el rebranding de Dunkin'
+**Comparación de la acción DNKN antes y después del cambio de nombre**
 
 **Curso:** Samsung Innovation Campus – Módulo de Python (Ecuador 2026)  
 **Sección:** EC...
@@ -7,21 +7,21 @@
 
 ---
 
-## 👥 Integrantes del Grupo
+## Integrantes del grupo
 - John López 
 - Jared Gonzalez
 - Jose Gaviño
 - Timothy Molina
-- Pablo backyardigans
+- Pablo Domínguez
 
 ---
 
-## 📝 Descripción del Proyecto
-Proyecto grupal que analiza, con un enfoque de estudio de eventos, si el rebranding de **Dunkin' Donuts → Dunkin'** (anunciado el **25 de septiembre de 2018** y oficial desde el **1 de enero de 2019**) ayudó a la acción de la empresa (símbolo bursátil **DNKN**).
+## Descripción del proyecto
+Proyecto grupal que describe si el comportamiento bursátil de **Dunkin' Brands (DNKN)** coincidió con el rebranding de **Dunkin' Donuts → Dunkin'**, anunciado el **25 de septiembre de 2018** y oficial desde el **1 de enero de 2019**. La comparación es descriptiva: no demuestra que el cambio de nombre causara los movimientos observados ni mide ventas, visibilidad o preferencia de compra.
 
 **Datos:**
 - `data/DNKN.csv`: histórico diario de la acción (Open, High, Low, Close, Adj Close y Volume) del 27-jul-2011 al 1-abr-2020. Es el dataset que analiza el notebook.
-- `data/Starbucks Dataset.csv`: mismo esquema, todavía no se usa en el notebook.
+- `data/Starbucks Dataset.csv`: datos de la acción de Starbucks, utilizados como referencia comparativa en las visualizaciones.
 
 **Flujo del análisis:**
 1. Contexto e hipótesis de investigación (H1).
@@ -29,7 +29,7 @@ Proyecto grupal que analiza, con un enfoque de estudio de eventos, si el rebrand
 3. Revisión de la calidad de los datos.
 4. Creación de variables secundarias (retorno diario, Base 100, media móvil de 200 días, distancia a la MA200, drawdown, monto operado, días al alza y periodo).
 5. Tabla comparativa **Antes vs Después** del rebranding.
-6. Visualizaciones.
+6. Visualizaciones de precio, rendimiento, volatilidad, volumen y comparación con Starbucks, incluido un semáforo descriptivo Antes/Después.
 
 **Criterios del análisis:**
 - Se excluyen los datos desde el 20-feb-2020 para quitar el efecto de la caída por el COVID.
@@ -38,7 +38,7 @@ Proyecto grupal que analiza, con un enfoque de estudio de eventos, si el rebrand
 
 ---
 
-## ⚙️ Instrucciones de Instalación y Ejecución
+## Instrucciones de instalación y ejecución
 
 ### Requisitos
 - **Python 3.13+**
@@ -47,7 +47,7 @@ Proyecto grupal que analiza, con un enfoque de estudio de eventos, si el rebrand
 
 ---
 
-### 🪜 Pasos de Ejecución
+### Pasos de ejecución
 
 1. **Clonar el repositorio o ubicarte en la carpeta del proyecto:**
    ```bash
@@ -70,7 +70,9 @@ Proyecto grupal que analiza, con un enfoque de estudio de eventos, si el rebrand
 
 ---
 
-## 📂 Estructura del Código (sugerida)
+## Estructura del código
+En la raíz se encuentran el notebook principal, las dependencias, la configuración de Git y este README. La carpeta `data` contiene los archivos CSV de Dunkin' y Starbucks.
+
 ```
 SIC26-Analisis-del-impacto-del-rebranding-en-la-visibilidad-y-preferencia-de-compra-de-productos/
 │
@@ -87,12 +89,12 @@ SIC26-Analisis-del-impacto-del-rebranding-en-la-visibilidad-y-preferencia-de-com
 
 ---
 
-## ✅ Herramientas Implementadas
+## Herramientas implementadas
 - **Lenguaje:** Python 3.13+
 - **Librerías principales:** `pandas, numpy, matplotlib, seaborn, scipy`
 - **Otras herramientas:** `Jupyter Notebook / VS Code, Git + GitHub`
 
 ---
 
-## 🌱 Impacto del Proyecto
-El proyecto permite evaluar con datos si una decisión de marca, como un cambio de nombre, coincide con cambios en el comportamiento de la acción de la empresa. Compara el antes y el después del rebranding en rendimiento, volatilidad, tendencia, caídas y monto operado, y sirve como ejemplo práctico de análisis de datos con Python aplicado a un caso real de negocio.
+## Alcance del proyecto
+El proyecto sirve como ejemplo de análisis de datos aplicado a un caso de negocio y describe cómo variaron el rendimiento, la volatilidad, la tendencia y el volumen de DNKN antes y después del rebranding. La comparación con Starbucks aporta contexto, pero no representa al mercado completo. Los datos no permiten medir visibilidad o preferencia de compra ni atribuir causalidad al cambio de nombre.
